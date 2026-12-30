@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- 공개 주소 확정 후 5개 절대 URL을 추가합니다. -->
+  <url><loc>https://subway-combination-guide.vercel.app/</loc></url>
+  <url><loc>https://subway-combination-guide.vercel.app/combos.html</loc></url>
+  <url><loc>https://subway-combination-guide.vercel.app/ingredients.html</loc></url>
+  <url><loc>https://subway-combination-guide.vercel.app/guide.html</loc></url>
+  <url><loc>https://subway-combination-guide.vercel.app/sources.html</loc></url>
 </urlset>
